@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+Titanic-Dataset.csv
+US_Top_50_Universities_2026.csv
+__pycache__/
+data.csv
+diabetes.csv
+heart.csv
+heart_disease.ipynb
+
+megaGymDataset.csv
+megaGymDataset.ipynb
+olympics_dataset.csv
+prac.ipynb
+prac_project.ipynb
+synthetic_dataset.csv
+synthetic_dataset.ipynb
+tmdb_5000_credits.csv
+tmdb_5000_movies.csv
+train.csv
+.idea/
+1.txt
+IRIS.csv
