@@ -1,1 +1,2 @@
 Live link: https://render-1-p6y6.onrender.com/
+This is a Ml application designed to suggest movies to users based on their interests and preferences. It analyzes information such as movie genres, ratings, keywords, and other movie characteristics to identify films that are similar to the user's choices. The main objective of the system is to help users discover relevant movies without having to search through a large collection manually. It provides personalized recommendations and makes the process of finding movies more convenient and engaging.
